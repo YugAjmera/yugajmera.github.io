@@ -1,0 +1,77 @@
+---
+title: "Introduction to Vision Langauage Models (VLMs)"
+date: 2025-08-10
+math: mathjax
+showToc: true # show contents
+TocOpen: false # open contents automantically
+---
+
+{{< figure src="../multimodal.png" align="center" caption="An illustration of a multimodal LLM. Ref: [Sabstian Raschka's blog](https://sebastianraschka.com/blog/2024/understanding-multimodal-llms.html)">}}
+
+CLIP -> CoCa -> Flamingo -> Llava -> Molmo
+
+Multimodal LLMs are large language models capable of processing multiple types of inputs, where each “modality” refers to a specific type of data—such as text, sound, images, videos, and more. Each channel has a unique advantage in representing certain concepts that facillitates a better understanding of the world.  
+
+Until now, we have looked at two modalities seperately: text in the GPT series and images in Vision Transformer. In this post, we will focus on combining the two modalities togethor, resulting in a architecture called "Vision-Langauage" models. 
+
+## Vision-Language Modelling
+
+A vision-language model is a fusion of vision and natural language models. It ingests images and their respective textual descriptions as inputs and learns to associate the knowledge from the two modalities. The vision part of the model captures spatial features from the images, while the language model encodes information from the text.
+
+Can we build a model that accepts text and image as input and then output text? 
+### Pre-training
+
+Data is one of the most important aspects of training VLMs. Having a diverse and balanced dataset
+is important for learning good world models that can span enough concepts. It is shown that Pretraining Vision-Language Models using a diverse and well-
+balanced dataset can enhance their generalization capabilities. 
+
+
+* Remove duplicates: It is also important to remove duplicates which occur a lot within large-scale datasets, this will save a lot of compute time and mitigate the risks of memorization.
+* Pruning: is also an important component since we want to be sure that the captions
+are indeed related to the image content. Use pretrained CLIP model and filter out pairs with the lowest score (cosine similarity). 
+
+Thus creating a balanced and diverse training dataset. 
+
+
+### Alignment/SFT
+Using machine-generated high quality instruction-following samples, shown the power of aligned LLMs in following human instruction, and improve the zero- and few-shot generalization abilities of LLMs. It is thus a natuaral idea to borrow the idea from NLP to computer vision,. 
+
+LLAVa was among the first models to incorporate instruction-fine-tuning in vision-
+langauge models to improve multimodal chat capabilities. The authors generate 158k
+synthetically generated visual instruction samples for fine-tuning. Specifically, they use COCO images, and use symbolic representation of them: 
+(1) captions: Describe the visual scene
+(2) bounding boxes: Localize these objects in the scene. 
+This is then fed as input to GPT-4 with some in-context examples, to generate three types of QA pairs shown in the figure below. 
+<Give example>
+
+Instruction fine-tuning with the same auto-regressive training objective. 
+
+### Evaluation
+As the main ability of VLMs is to map text with images, it is crucial to measure visio-
+linguistic abilities so as to ensure that the words are actually mapping to visual clues.
+Early tasks used to evaluate VLMs were image captioning and Visual Question Answering
+(VQA).
+
+## Architectures
+
+### Llava (2023)
+Its architecture includes:
+* A pretrained Vicuna language model encoder: Model from the best intrsuction following capabilies in language tasks amond publicly available checkpoints. 
+
+* A pretrained CLIP ViT-L/14 vision encoder which provides visual features. 
+
+* Linear projector layer to connect image features into the word embedding space. 
+
+* Concatenate projected image features with word embeddings of language intruction and feed this into the language model that then generates the answer. 
+
+Training
+1. Pretraining for feature-alignment: Used filtered CC3M (image-caption pairs) with the question to describe the image and ground truth prediction being the caption itself. While training, they keep the visual encoder and LLM weights frozen, and only train the projection layer with maximum likelihood. In this stage, the 
+
+2. Finetuned end-to-end: 
+
+### Llava-1.5
+
+
+
+## References
+* 

@@ -1,0 +1,3 @@
+The splitting of key, value, and query tensors is achieved through tensor reshaping and transposition. First, we reshape them to introduce the `num_heads` dimension, then transpose to bring `num_heads` before the $\text{N}$ dimension. This allows us to compute attention in parallel across all heads using batched matrix multiplication.
+
+After computing attention, the context vectors from all heads are transposed back to their original shape and flattened, effectively combining the outputs from all heads.

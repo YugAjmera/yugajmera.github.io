@@ -139,6 +139,8 @@ Exactly similar to GPT-3.
 
 {{< figure src="../llama-1-2.png" align="center" caption="Token counts refer to pretraining data only. All models are trained with a global batch-size of 4M tokens. Bigger models — 34B and 70B — use Grouped-Query Attention (GQA) for improved inference scalability.">}}
 
+Matches the performnace of GPT-3. 
+
 Fine-Tuning Details. For supervised fine-tuning, we use a cosine learning rate schedule with an initial
 learning rate of 2 × 10−5
 , a weight decay of 0.1, a batch size of 64, and a sequence length of 4096 tokens.
