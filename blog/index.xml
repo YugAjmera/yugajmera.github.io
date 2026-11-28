@@ -1,110 +1,110 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Posts on YA’s Almanac</title>
-    <link>https://yugajmera.github.io/posts/</link>
-    <description>Recent content in Posts on YA’s Almanac</description>
+    <title>YA’s Almanac on Yug Ajmera</title>
+    <link>https://yugajmera.github.io/blog/</link>
+    <description>Recent content in YA’s Almanac on Yug Ajmera</description>
     <generator>Hugo -- 0.124.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 02 Oct 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://yugajmera.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>DSA Cheatsheet</title>
-      <link>https://yugajmera.github.io/posts/00-dsa/post/</link>
-      <pubDate>Thu, 02 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/00-dsa/post/</guid>
-      <description>List (Dynamic Array) list = [1, 2, 3]
-Operation Code Time complexity Get / Set element list[i] or list[i] = 3 O(1) Add element list.append(3) O(1) Add at an index list.insert(i, 3) O(n) Pop last element list.pop() O(1) Pop at an index list.pop(i) O(n) Delete element by value list.remove(3) O(n) Search element 3 in x O(n) Find index of element list.index(3) O(n) Use Dictionary [element → index] instead Sort sorted_list = sorted(list, reverse = False) or list.</description>
-    </item>
+    <lastBuildDate>Thu, 17 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yugajmera.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Transformers for Image Classification: ViT and CLIP</title>
-      <link>https://yugajmera.github.io/posts/07-vit/post/</link>
+      <link>https://yugajmera.github.io/blog/07-vit/post/</link>
       <pubDate>Thu, 17 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/07-vit/post/</guid>
+      <guid>https://yugajmera.github.io/blog/07-vit/post/</guid>
       <description>Modelling in computer vision has long been dominated by convolutional neural networks (CNNs). We’ve already discussed famous architectures like VGGNet and ResNet in previous posts, which have served as the primary backbones for a variety of vision tasks.
 In contrast, network architectures in natural language processing (NLP) have evolved along a different trajectory. The dominant architecture in NLP is the Transformer, designed for sequence modeling. Models like GPT-3 have achieved remarkable success, scaling to over 100 billion parameters thanks to their computational efficiency and scalability.</description>
     </item>
     <item>
       <title>GPT Series Part 3: Building GPT-2 &amp; Sampling Techniques</title>
-      <link>https://yugajmera.github.io/posts/06-gpt2/post/</link>
+      <link>https://yugajmera.github.io/blog/06-gpt2/post/</link>
       <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/06-gpt2/post/</guid>
+      <guid>https://yugajmera.github.io/blog/06-gpt2/post/</guid>
       <description>Building on our previous exploration of GPT-1, let&amp;rsquo;s now modify its architecture to recreate the GPT-2 [1] small model, which contains 124 million parameters. Although the original paper refers to it as 117M, OpenAI later clarified the actual count.
 A key advantage of GPT-2 is that OpenAI released its pre-trained weights, which we can directly load into our implementation. This not only serves as a sanity check for our model but also provides a strong foundation for fine-tuning.</description>
     </item>
     <item>
       <title>GPT Series Part 2: Implementing BPE Tokenizer</title>
-      <link>https://yugajmera.github.io/posts/06-gpt-bpe-tokenizer/post/</link>
+      <link>https://yugajmera.github.io/blog/06-gpt-bpe-tokenizer/post/</link>
       <pubDate>Sat, 22 Feb 2025 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/06-gpt-bpe-tokenizer/post/</guid>
+      <guid>https://yugajmera.github.io/blog/06-gpt-bpe-tokenizer/post/</guid>
       <description>In the previous post, we trained a character-level GPT-1 model from scratch, but it struggled to produce coherent words. Since each token represented a single character, the model had to learn the structure of words and sentences entirely from scratch, which is nearly impossible given our limited training data.
 This highlights the importance of tokenization, one of the most critical preprocessing steps in training large language models. Representing subwords or whole words as tokens, instead of individual characters, can significantly improve learning efficiency and language understanding.</description>
     </item>
     <item>
       <title>GPT Series Part 1: Understanding LLMs &amp; Coding GPT-1 from scratch</title>
-      <link>https://yugajmera.github.io/posts/06-gpt/post/</link>
+      <link>https://yugajmera.github.io/blog/06-gpt/post/</link>
       <pubDate>Mon, 27 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/06-gpt/post/</guid>
+      <guid>https://yugajmera.github.io/blog/06-gpt/post/</guid>
       <description>By now, you&amp;rsquo;ve probably used OpenAI&amp;rsquo;s ChatGPT—a chatbot that has taken the AI community by storm and transformed the way we work. First released in 2022 with GPT-3.5 (Generative Pre-trained Transformer 3.5) as its backend model, it reached one million users in just five days and a staggering 100 million in two months.
 ChatGPT interface
 The unprecedented success of ChatGPT fueled further research into the technology behind it—Large Language Models (LLMs).</description>
     </item>
     <item>
       <title>Generalizing Attention with Transformers</title>
-      <link>https://yugajmera.github.io/posts/05-transformer/post/</link>
+      <link>https://yugajmera.github.io/blog/05-transformer/post/</link>
       <pubDate>Mon, 18 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/05-transformer/post/</guid>
+      <guid>https://yugajmera.github.io/blog/05-transformer/post/</guid>
       <description>In the previous post, we explored sequence modeling using an encoder-decoder architecture connected through an attention mechanism. This mechanism allows the decoder to &amp;ldquo;attend&amp;rdquo; to different parts of the input at each time step while generating the output sequence.
 Attention can also be applied to a variety of tasks, such as image captioning. In this case, the decoder RNN focuses on different regions of the input image as it generates each word of the output caption.</description>
     </item>
     <item>
       <title>Sequence Modeling with Recurrent Neural Networks and Attention</title>
-      <link>https://yugajmera.github.io/posts/05-attention/post/</link>
+      <link>https://yugajmera.github.io/blog/05-attention/post/</link>
       <pubDate>Fri, 08 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/05-attention/post/</guid>
+      <guid>https://yugajmera.github.io/blog/05-attention/post/</guid>
       <description>In previous discussions, we focused on feedforward neural networks, which take a single image as input, process it through multiple layers of convolution, normalization, and fully connected layers, and output a single label for image classification tasks. This is a one-to-one relationship: a single image maps to a single output label.
 However, there are other types of problems we want to solve using deep learning that involve variable-length sequences as both inputs and outputs.</description>
     </item>
     <item>
       <title>ImageNet Challenge: The Olympics of Deep Learning</title>
-      <link>https://yugajmera.github.io/posts/03-imagenet/post/</link>
-      <pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/03-imagenet/post/</guid>
+      <link>https://yugajmera.github.io/blog/03-imagenet/post/</link>
+      <pubDate>Wed, 30 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/03-imagenet/post/</guid>
       <description>The ImageNet Large Scale Visual Recognition Challenge (ILSVRC) was an annual competition that took place from 2010 to 2017, attracting teams from around the world to showcase their best-performing image classification models. This challenge became a crucial benchmark in the field, with its winners significantly influencing the landscape of image recognition and deep learning research.
 The competition used a subset of the ImageNet dataset, containing 1.3M training examples across 1000 different classes, with 50k validation and 100k test examples.</description>
     </item>
     <item>
       <title>Convolutional Neural Networks: Deep Learning for Image Recognition</title>
-      <link>https://yugajmera.github.io/posts/02-cnn/post/</link>
-      <pubDate>Sun, 18 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/02-cnn/post/</guid>
+      <link>https://yugajmera.github.io/blog/02-cnn/post/</link>
+      <pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/02-cnn/post/</guid>
       <description>Linear classifiers or MLPs that we have discussed so far don&amp;rsquo;t respect the 2D spatial structure of input images. These images are flattened into a 1D vector before passing them through the network which destroys the spatial structure of the image.
 This creates a need for a new computational model that can operate on images while preserving spatial relationships — Convolutional Neural Networks (CNNs). Let&amp;rsquo;s understand the components of this CNN model.</description>
     </item>
     <item>
-      <title>Deep Learning Basics Part 3: The Cherry on Top</title>
-      <link>https://yugajmera.github.io/posts/01-dl3/post/</link>
-      <pubDate>Sun, 21 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/01-dl3/post/</guid>
-      <description>We’ve already coded our first neural network architecture from scratch and learned how to train it. Our deep learning cake is almost ready, but we still need the toppings to make it more appealing. In this part, we’re going to discuss the available toppings—concepts that enhance optimization and help us reach a better final solution for the model’s weights. The most important topping among them is Regularization.
-Regularization When optimizing, our goal is to find the specific set of weights that minimize loss our training data, aiming for the highest possible accuracy on the test set.</description>
+      <title>Deep Learning Basics Part 1: The Base  of the Cake</title>
+      <link>https://yugajmera.github.io/blog/01-dl1/post/</link>
+      <pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/01-dl1/post/</guid>
+      <description>While there is a wealth of deep learning content scattered across the internet, I wanted to create a one-stop solution where you can find all the fundamental concepts needed to write your own neural network from scratch.
+This series is inspired by Justin Johnson&amp;rsquo;s course, and Stanford&amp;rsquo;s CS231n. I would also highly recommend watching Andrej Karpathy&amp;rsquo;s videos.
+Image Classification Before diving into the details, let’s start with the basics: image classification.</description>
     </item>
     <item>
       <title>Deep Learning Basics Part 2: The Icing</title>
-      <link>https://yugajmera.github.io/posts/01-dl2/post/</link>
-      <pubDate>Fri, 05 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/01-dl2/post/</guid>
+      <link>https://yugajmera.github.io/blog/01-dl2/post/</link>
+      <pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/01-dl2/post/</guid>
       <description>In the last post, we introduced Linear Classifiers as the simplest model in deep learning for image classification problems. We discussed how Loss Functions express preferences over different choices of weights, and how Optimization minimizes these loss functions to train the model.
 However, linear classifiers have limitations: their decision boundaries are linear, which makes them inadequate for classifying complex data. One option is to manually extract features from the input image and transform them into a feature space, hoping that it makes the data linearly separable.</description>
     </item>
     <item>
-      <title>Deep Learning Basics Part 1: The Base  of the Cake</title>
-      <link>https://yugajmera.github.io/posts/01-dl1/post/</link>
-      <pubDate>Mon, 01 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://yugajmera.github.io/posts/01-dl1/post/</guid>
-      <description>While there is a wealth of deep learning content scattered across the internet, I wanted to create a one-stop solution where you can find all the fundamental concepts needed to write your own neural network from scratch.
-This series is inspired by Justin Johnson&amp;rsquo;s course, and Stanford&amp;rsquo;s CS231n. I would also highly recommend watching Andrej Karpathy&amp;rsquo;s videos.
-Image Classification Before diving into the details, let’s start with the basics: image classification.</description>
+      <title>Deep Learning Basics Part 3: The Cherry on Top</title>
+      <link>https://yugajmera.github.io/blog/01-dl3/post/</link>
+      <pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/01-dl3/post/</guid>
+      <description>We’ve already coded our first neural network architecture from scratch and learned how to train it. Our deep learning cake is almost ready, but we still need the toppings to make it more appealing. In this part, we’re going to discuss the available toppings—concepts that enhance optimization and help us reach a better final solution for the model’s weights. The most important topping among them is Regularization.
+Regularization When optimizing, our goal is to find the specific set of weights that minimize loss our training data, aiming for the highest possible accuracy on the test set.</description>
+    </item>
+    <item>
+      <title>DSA Cheatsheet</title>
+      <link>https://yugajmera.github.io/blog/00-dsa/post/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yugajmera.github.io/blog/00-dsa/post/</guid>
+      <description>List (Dynamic Array) list = [1, 2, 3]
+Operation Code Time complexity Get / Set element list[i] or list[i] = 3 O(1) Add element list.append(3) O(1) Add at an index list.insert(i, 3) O(n) Pop last element list.pop() O(1) Pop at an index list.pop(i) O(n) Delete element by value list.remove(3) O(n) Search element 3 in x O(n) Find index of element list.index(3) O(n) Use Dictionary [element → index] instead Sort sorted_list = sorted(list, reverse = False) or list.</description>
     </item>
   </channel>
 </rss>
