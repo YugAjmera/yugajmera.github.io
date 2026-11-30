@@ -2,36 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yugajmera.github.io/blog/07-vit/post/</loc>
-    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/</loc>
-    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/</loc>
-    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/06-gpt2/post/</loc>
-    <lastmod>2025-03-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/06-gpt-bpe-tokenizer/post/</loc>
-    <lastmod>2025-02-22T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/06-gpt/post/</loc>
-    <lastmod>2025-01-27T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/05-transformer/post/</loc>
-    <lastmod>2024-11-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/05-attention/post/</loc>
-    <lastmod>2024-11-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/03-imagenet/post/</loc>
-    <lastmod>2024-10-30T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yugajmera.github.io/blog/02-cnn/post/</loc>
-    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://yugajmera.github.io/blog/01-dl1/post/</loc>
     <lastmod>2024-10-08T00:00:00+00:00</lastmod>
   </url><url>
@@ -41,9 +11,39 @@
     <loc>https://yugajmera.github.io/blog/01-dl3/post/</loc>
     <lastmod>2024-10-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://yugajmera.github.io/categories/</loc>
+    <loc>https://yugajmera.github.io/blog/02-cnn/post/</loc>
+    <lastmod>2024-10-28T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/03-imagenet/post/</loc>
+    <lastmod>2024-10-30T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/05-attention/post/</loc>
+    <lastmod>2024-11-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/05-transformer/post/</loc>
+    <lastmod>2024-11-18T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/06-gpt/post/</loc>
+    <lastmod>2025-01-27T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/06-gpt-bpe-tokenizer/post/</loc>
+    <lastmod>2025-02-22T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/06-gpt2/post/</loc>
+    <lastmod>2025-03-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/07-vit/post/</loc>
+    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yugajmera.github.io/blog/00-dsa/post/</loc>
+  </url><url>
+    <loc>https://yugajmera.github.io/blog/</loc>
+    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/</loc>
+    <lastmod>2025-04-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yugajmera.github.io/categories/</loc>
   </url><url>
     <loc>https://yugajmera.github.io/search/</loc>
   </url><url>
